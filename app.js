@@ -18,7 +18,7 @@ const SITE_CONFIG = {
   // 3. NO-BACKEND GOOGLE SHEETS TRACKING (Optional, 100% Free):
   //    Paste your Google Apps Script Web App URL here (see SETUP.md for 2-minute instructions)
   //    to store all attendee counts & performer emails in a shared Google Sheet!
-  GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxy1kle1DIkSq6FEBlAi1Alvn1yfOXnRO5RgCoyln-PIqmPmV9TjOHW4bSurCmXnBY/exec",
+  GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzWCgVJm5jzqpfrW_yB0wCnCS0kTcyrHw4qop2GYmBAC-6BtERXGcETJKfhj2fnmJo/exec",
 
   // 4. Starting baseline counts (set to 0 when using live Google Sheets tracking):
   BASE_ATTENDEE_COUNT: 0,
